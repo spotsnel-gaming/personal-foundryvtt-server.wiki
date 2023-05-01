@@ -11,7 +11,7 @@ emphasis on simplicity. It uses Tailscale to expose this as a private
 service on a Tailnet. Instead of fighting configuration and passwords,
 you can focus on gaming and fighting goblins.
 
-![](./screenshot.jpg)
+![](https://github.com/spotsnel-gaming/private-foundryvtt-server/blob/main/screenshot.jpg)
 
 
 Note: you need to have a license key to use FoundryVTT
