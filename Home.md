@@ -1,3 +1,6 @@
+Private FoundryVTT server
+=========================
+
 
 **Fight goblins, not unwelcome guests!**
 
